@@ -2,7 +2,7 @@
 
 # nofear
 
-Cursor-tracking eye shaders for [Ghostty 1.3+](https://ghostty.org/), inspired by `cowsay -f eyes` and 90s NO FEAR decals.<br>
+Cursor-tracking eye shaders for [Ghostty 1.3+](https://ghostty.org/), inspired by `cowsay -f eyes` and the 90s NO FEAR brand.<br>
 Follows your cursor smoothly, blinks naturally, and adapts to dark and light themes.
 
 </div>
@@ -118,7 +118,7 @@ Reload Ghostty with `⌘⇧,` (macOS) or `Ctrl+Shift+,` (Linux). For motion curv
 
 ## Inspiration
 
-This pack started from the classic `cowsay -f eyes` ASCII art (`eyes.cow`), combined with 90s NO FEAR decal geometry and `watchful-eyes.glsl`.
+This pack started from the classic `cowsay -f eyes` ASCII art (`eyes.cow`), combined with the 90s NO FEAR brand's eye geometry and `watchful-eyes.glsl`.
 
 <p align="center">
   <img src="previews/inspiration-cowsay.png" alt="cowsay -f eyes" width="360">
