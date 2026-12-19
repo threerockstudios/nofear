@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/5ed99e67-1bda-4457-bf8f-dc679f145938
 
 ## NoFear for macOS
 
-The easiest way to use these shaders on macOS is **NoFear** — a free, native macOS app that switches styles in one click and customizes everything live without editing GLSL or touching your Ghostty config by hand.
+The easiest way to use these shaders on macOS is **NoFear** — a free, open-source, native macOS app that switches styles in one click and customizes everything live without editing GLSL or touching your Ghostty config by hand.
 
 <div align="center">
   <a href="https://www.threerockstudios.com/nofear/download/macos">
@@ -32,7 +32,7 @@ The easiest way to use these shaders on macOS is **NoFear** — a free, native m
     </picture>
   </a>
   <br>
-  <sub>Free · macOS 13+ Universal · Apple Notarized · <a href="https://www.threerockstudios.com/nofear">Website</a></sub>
+  <sub>Free · <a href="macos/">Open Source</a> · macOS 13+ Universal · Apple Notarized · <a href="https://www.threerockstudios.com/nofear">Website</a></sub>
 </div>
 
 <br>

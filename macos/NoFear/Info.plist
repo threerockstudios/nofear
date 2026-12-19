@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>CFBundleURLName</key>
+			<string>com.threerockstudios.nofear.url</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>nofear</string>
+			</array>
+		</dict>
+	</array>
+	<key>SUAllowsAutomaticUpdates</key>
+	<true/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://www.threerockstudios.com/nofear/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>yHGyAAR1N7h2UCF3qXWTU7pkhSQwFqGNQ+IEe46uA68=</string>
+	<key>SUScheduledCheckInterval</key>
+	<integer>86400</integer>
+	<key>TRSRadarIngestKey</key>
+	<string>$(RADAR_INGEST_KEY)</string>
+</dict>
+</plist>

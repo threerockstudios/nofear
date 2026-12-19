@@ -1,1 +1,36 @@
+# macOS
 .DS_Store
+
+# Xcode / macOS app build artifacts
+macos/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.hmap
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+
+# Editors
+*.swp
+*~
+
+# Public repo safety: NEVER commit secrets or encrypted key backups
+secrets/
+*.gpg
+*.key
+*.p12
+*.p8
+*.pem
+*.cer
+*.jks
+*.keystore
+*.pass
+*.rev
